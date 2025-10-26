@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Mirror</string>
+    <string name="start_mirroring">Start Mirroring</string>
+    <string name="stop_mirroring">Stop Mirroring</string>
+    <string name="status_idle">Ready to mirror</string>
+    <string name="status_capturing">Mirroring active</string>
+    <string name="notification_title">Screen Mirroring</string>
+    <string name="notification_text">Mirroring screen to tablet</string>
+</resources>

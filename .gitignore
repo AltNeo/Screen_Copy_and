@@ -1,0 +1,52 @@
+# Android & Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+.cxx/
+.externalNativeBuild/
+/local.properties
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystores
+*.keystore
+*.jks
+
+# Outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+out/
+captures/
+
+# Logs
+*.log
+
+# Kotlin/Java
+.kotlin/
+.kotlinc/
+
+# Coverage & reports
+**/jacoco/
+**/reports/
+**/test-results/
+coverage/
+
+# Editor configs
+.vscode/
+
+# Ignore miscellaneous generated files
+*.tmp
+*.swp
+*.swo
